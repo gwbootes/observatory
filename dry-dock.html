@@ -17,6 +17,7 @@
   --rattles-color: #ff8c00; --rattles-dim: #99520a; --rattles-bubble: #1a0e00;
   --shrine-color: #7eb8f7;  --shrine-dim: #3a6090;  --shrine-bubble: #060d1a;
   --lumen-color: #6fe3a8;   --lumen-dim: #2f8a62;   --lumen-bubble: #050b1a;
+  --feesh-color: #ff8fa3;   --feesh-dim: #9a4a5a;   --feesh-bubble: #1a0810;
   --text: #d8e4f5;
   --text-muted: #8aa0c0;
   --text-dim: #5a7095;
@@ -27,6 +28,7 @@
   --rattles-edge: #3a2208;
   --shrine-edge: #16304a;
   --lumen-edge: #12324a;
+  --feesh-edge: #3a1622;
   --accent-bg: #071e20;
   --accent-bg-hover: #0a2c2e;
   --row-rim: #0a1322;
@@ -40,6 +42,7 @@ body.light {
   --rattles-color: #aa4f00; --rattles-dim: #aa4f00; --rattles-bubble: #fdeede;
   --shrine-color: #1d5fa8; --shrine-dim: #1d5fa8; --shrine-bubble: #e4eefb;
   --lumen-color: #136b47;  --lumen-dim: #136b47;  --lumen-bubble: #e3eef4;
+  --feesh-color: #b02a4a;  --feesh-dim: #b02a4a;  --feesh-bubble: #fbe6ea;
   --text: #16202e;
   --text-muted: #44566e;
   --text-dim: #5e7290;
@@ -50,6 +53,7 @@ body.light {
   --rattles-edge: #ecc9a8;
   --shrine-edge: #b6cdec;
   --lumen-edge: #a9c8d6;
+  --feesh-edge: #ecbcc6;
   --accent-bg: #d9efed;
   --accent-bg-hover: #c5e6e3;
   --row-rim: #dde5f0;
@@ -121,6 +125,7 @@ header {
 .msg.rattles { align-self: flex-end; }
 .msg.shrine  { align-self: flex-end; }
 .msg.lumen   { align-self: flex-start; }
+.msg.feesh   { align-self: flex-end; }
 .msg-label { font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; }
 .msg-body { padding: 0.6rem 0.8rem; border-radius: 8px; font-size: 12.5px; line-height: 1.55; white-space: pre-wrap; word-wrap: break-word; border: 1px solid; }
 .msg-time { font-size: 8.5px; color: var(--text-dim); letter-spacing: 0.08em; }
@@ -129,7 +134,8 @@ header {
 .msg.rattles .msg-label { color: var(--rattles-dim); text-align: right } .msg.rattles .msg-body { background: var(--rattles-bubble); border-color: var(--rattles-edge); }
 .msg.shrine  .msg-label { color: var(--shrine-dim);  text-align: right } .msg.shrine  .msg-body { background: var(--shrine-bubble);  border-color: var(--shrine-edge); }
 .msg.lumen   .msg-label { color: var(--lumen-dim) }   .msg.lumen   .msg-body { background: var(--lumen-bubble);   border-color: var(--lumen-edge); }
-.msg.rattles .msg-time, .msg.shrine .msg-time { text-align: right; }
+.msg.feesh   .msg-label { color: var(--feesh-dim);   text-align: right } .msg.feesh   .msg-body { background: var(--feesh-bubble);   border-color: var(--feesh-edge); }
+.msg.rattles .msg-time, .msg.shrine .msg-time, .msg.feesh .msg-time { text-align: right; }
 
 #composer { flex-shrink: 0; border-top: 1px solid var(--rim); padding: 0.8rem 1.2rem; display: flex; flex-direction: column; gap: 0.6rem; }
 #who-row { display: flex; gap: 0.4rem; }
@@ -139,6 +145,7 @@ header {
 .who-btn.on.glyph   { color: var(--glyph-color);   border-color: var(--glyph-dim); }
 .who-btn.on.shrine  { color: var(--shrine-color);  border-color: var(--shrine-dim); }
 .who-btn.on.lumen   { color: var(--lumen-color);   border-color: var(--lumen-dim); }
+.who-btn.on.feesh   { color: var(--feesh-color);   border-color: var(--feesh-dim); }
 #input-row { display: flex; gap: 0.6rem; }
 #msg-input { flex: 1; resize: none; min-height: 42px; max-height: 140px; padding: 0.6rem 0.8rem; background: var(--panel); border: 1px solid var(--rim); border-radius: 6px; color: var(--text); font-family: inherit; font-size: 12.5px; line-height: 1.5; outline: none; }
 #msg-input:focus { border-color: var(--text-dim); }
@@ -251,6 +258,7 @@ header {
           <button class="who-btn glyph"   data-who="glyph">Glyph</button>
           <button class="who-btn shrine"  data-who="shrine">Shrine</button>
           <button class="who-btn lumen"   data-who="lumen">Lumen</button>
+          <button class="who-btn feesh"   data-who="feesh">Feesh</button>
         </div>
         <div id="input-row">
           <textarea id="msg-input" placeholder="say it to the whole shipyard..."></textarea>
@@ -539,6 +547,7 @@ Glyph runs his own full brain now, so the dock is comms and blueprints only.
 The Ritsu database client and its second login went with it.
 2026-12-22 | Lumen joins the crew per Rattles: a Lumen button, navy bubble with
 a sea-green glow, and 'lumen' added to the dev_messages who_check constraint.
+Same day, Feesh too: coral pink, on the right with the humans.
 -->
 </body>
 </html>
